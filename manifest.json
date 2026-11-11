@@ -1,0 +1,22 @@
+{
+  "manifest_version": "0.2",
+  "name": "garmin-connect",
+  "display_name": "Garmin Connect",
+  "version": "1.0.0",
+  "description": "Lokaler MCP-Server für Garmin-Connect-Daten (Aktivitäten, Schlaf, Herzfrequenz, Body Battery, Körperkomposition, Trainingsstatus, Schritte, VO2max, Rennzeit-Prognosen, Stress, HRV).",
+  "author": {
+    "name": "Pat"
+  },
+  "server": {
+    "type": "python",
+    "entry_point": "server.py",
+    "mcp_config": {
+      "command": "${__dirname}/.venv/bin/python3",
+      "args": [
+        "${__dirname}/server.py"
+      ],
+      "env": {}
+    }
+  },
+  "license": "MIT"
+}
